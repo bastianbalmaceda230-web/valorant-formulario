@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Formulario Tarreo   
+    </title>
+</head>
+<header>
+</header>
+<main>
+    <h1>Registro-Tarreo Valorant</h1>
+    <p>Completa tus datos para asegurar tu cupo en el torneo</p>
+    <form class="formulario">
+        <label >Nombre Completo</label>
+        <br>
+        <input type="text" required minlength="5" placeholder="Ej:Juan Perez">
+        <br><br>
+        <label>Riot ID (Incluye #)</label>
+        <br>
+        <input type="text" required pattern="^[A-Z0-9._%+-]+#[A-Z0-9.-]+\.[A-Z]{2,4}$" placeholder="Tenz#NA1">
+        <br> <br>
+        <label>Correo Electronico</label>
+        <br>
+        <input type="email" required placeholder="tu@correo.cl">
+        <br><br>
+        <label>Edad</label>
+        <br>
+        <input type="number" required min="17" placeholder="18">
+        <br><br>
+        <label>Rango Actual</label>
+        <br> <br>
+        <select name="Rango" id="Rango" required >
+        <option value=""disabled selected>Selecciona tu Rango</option>
+        <option value="rango">Hierro-Bronce</option>
+        <option value="rango">Bronce-Plata</option>
+        <option value="rango">Plata-Oro</option>
+        <option value="rango">Oro-Platino</option>
+        <option value="rango">Platino-Diamante</option>
+        <option value="rango">Diamante-Ascendente</option>
+        <option value="rango">Ascendente-Inmortal</option>
+        <option value="rango">Inmortal-Radiante</option>
+        </select>
+        <br><br>
+        <input class="confirmar" type="submit" value="Confirmar Inscripcion">
+    </form>
+
+
+</main>
+<body>
+    
+</body>
+</html>
